@@ -1,0 +1,9 @@
+# Pastas de sistemas operacionais e VS Code
+.vscode/
+.DS_Store
+
+# Arquivos do Docker/Python que não devem ir para o repo
+__pycache__/
+*.pyc
+*.pyo
+.env
